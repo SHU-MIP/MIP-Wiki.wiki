@@ -6,6 +6,13 @@
 * 全部的 MIP 数据采用了 mongoDb 作为唯一的数据存储，交互逻辑均基于 mongoDb,部分系统业务信息和 Log 信息采用 mysql 和 redis  
 
 **架构图**  
+![图](https://raw.githubusercontent.com/SHU-MIP/MIP-Wiki/master/img/flow.png)
+
+
+## MIP-Block 简单文档
+ 
+* [简单接口和参数，地址->](https://github.com/SHU-MIP/MIP-Wiki/blob/master/BLOCK.md)
+
 
 
 ## MIP-Search 后端接口
